@@ -247,6 +247,10 @@ JSON object with `relevant` (boolean) and `reason` (string).
   ""relevant"": true,
   ""reason"": ""Verified: The article discusses Prof. Naomi Habib from the Hebrew University of Jerusalem and her receipt of a prestigious €2.1 million ERC Consolidator Grant to investigate SuperAgers and Alzheimer's disease resilience. This matters for Yissum because major translational research funding of this scale in neurodegeneration and glial cell mechanisms represents significant award intelligence and a foundation for future diagnostic and therapeutic applications.""
 }",,,,,,google_news,EurekAlert!,resolved,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXN280YWFXNTFSMEF5RGpMQmNNd3dxcmplWnZJSDhRUWk0MV84VHJmSlhEaUJlOS1vU0xqQWpKajlKbVVqWU1jemQ2MGRpRlpPYmROZEdYNmg?oc=5,gemini-flash-lite-latest,https://mediasvc.eurekalert.org/Api/v1/Multimedia/885ba045-7621-499b-956b-cc6d3acae5ad/Rendition/thumbnail/Content/Public,evt_habib-naomi_0,
+14/12/2026,Prof. Naomi Habib (IMAGE) - EurekAlert!,eurekalert.org,https://www.eurekalert.org/multimedia/1167359,Prof. Naomi Habib (IMAGE) EurekAlert!,Google News - Researcher - Habib Naomi,naomi habib,full_keyword,FALSE,"Rejected: The article text is merely a multimedia image repository entry from EurekAlert for Prof. Naomi Habib of the Hebrew University of Jerusalem, with a passing reference to ERC grants in a sidebar or recommended section. It contains no concrete translational, commercial, or licensing signals to establish Yissum business-development value.","FULL_TEXT: {
+  ""relevant"": false,
+  ""reason"": ""Rejected: The article text is merely a multimedia image repository entry from EurekAlert for Prof. Naomi Habib of the Hebrew University of Jerusalem, with a passing reference to ERC grants in a sidebar or recommended section. It contains no concrete translational, commercial, or licensing signals to establish Yissum business-development value.""
+}",,,,,,google_news,EurekAlert!,resolved,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YRGNlUUZ1cktvTFo0NmpqdXRYQ3hjaHgtemxBV3BIckRIenNtZFJIdDFBdVZ2TGw4VzFGeTR6TWRfbWp0Q3JTb3l0b3ZLY0otaEs5SEp2Ulg?oc=5,gemini-flash-lite-latest,,,
 14/12/2026,Visual Impairment Market Analysis Emphasizing Major Segments and Regional Development - openPR.com,openpr.com,https://www.openpr.com/news/4715540/visual-impairment-market-analysis-emphasizing-major-segments,Visual Impairment Market Analysis Emphasizing Major Segments and Regional Development openPR.com,Google News - Company - OrCam Technologies,orcam technologies,full_keyword,TRUE,Verified: The article is genuinely about OrCam Technologies Ltd. as a key industry player in the visual impairment market and explicitly highlights the commercial product launch of the OrCam Read 3. This matters for Yissum as it provides relevant market intelligence and validates the ongoing commercial traction of our portfolio company in the assistive technology sector.,"FULL_TEXT: {
   ""relevant"": true,
   ""reason"": ""Verified: The article is genuinely about OrCam Technologies Ltd. as a key industry player in the visual impairment market and explicitly highlights the commercial product launch of the OrCam Read 3. This matters for Yissum as it provides relevant market intelligence and validates the ongoing commercial traction of our portfolio company in the assistive technology sector.""
@@ -694,42 +698,3 @@ Title: ""Altimmune Inc (ALT) Stock Price, Quote, News & History - Benzinga""; Sn
   ""relevant"": false,
   ""reason"": ""Rejected: The article text is entirely about a high school girls varsity basketball game between Whitewright and Miller Grove. The keyword match for Point 6 is an irrelevant namesake or false positive appearing purely in automated sports network boilerplate text, and there is no connection to the Yissum portfolio company.""
 }",,,,,,google_news,NFHS Network,resolved,https://news.google.com/rss/articles/CBMilgFBVV95cUxQdk9rZmdQU2J0dmJodWFYenVXMXhlcVRkUU5SdXRheEh5cWxnREJ0bURZWUhUZmZTMm1iMVN3Zmg1aVpMQjNHcEo4RHVjazh6SjBHRUFzSjlRTGozQ0l6NWpmUmw1b2xyUTRzQXhMWkNaVUJSMWpUUzZMUW43SG9FSGVwWVNLeGJtcEcwZFk3ZjFhTENxWmc?oc=5,gemini-flash-lite-latest,,,
-10/12/2026,"Scopus Biopharma Inc (OTC: SCPS) Share Price, SCPS Stock News, SCPS Share Price & Updates - kalkine.ca",kalkine.ca,https://stockanalysis.com/quote/otc/SCPS/,"Scopus Biopharma Inc (OTC: SCPS) Share Price, SCPS Stock News, SCPS Share Price & Updates kalkine.ca",Google News - Company - Scopus BioPharma,scopus biopharma,full_keyword,FALSE,"Rejected: The content refers to Scopus BioPharma, but the page is an automated stock quote and financial data summary from kalkine.ca. Per the relevance criteria, stock price pages and automated market commentary are considered irrelevant as they do not report new strategic events such as current fundraising, clinical milestones, or partnerships.","FULL_TEXT: Senior Innovation Analyst for Yissum.
-Analyze a news item to see if it's strategically relevant for BD & Licensing.
-""Scopus BioPharma"" (Confirmed Yissum portfolio company).
-FULL_TEXT.
-Determine if the article is a ""False Positive"" or genuinely relevant based on specific criteria.
-
-        *   RELEVANT: Fundraising, Clinical/Regulatory progress, M&A, Strategic Partnerships, Material Product/Commercial Launch.
-        *   IRRELEVANT: Stock quote/price pages, automated market commentary, market research reports that only list the company, passing mentions in lists/roundups, unrelated namesakes.
-
-    *   Title: ""Scopus Biopharma Inc (OTC: SCPS) Share Price, SCPS Stock News, SCPS Share Price & Updates - kalkine.ca""
-    *   Full Content:
-        *   The main body of the page is a stock quote page (Price, Market Cap, Revenue, Net Income, EPS, Volume, etc.).
-        *   It contains an ""About"" section describing the company (clinical-stage biopharmaceutical company, Duet Platform, etc.).
-        *   It lists a series of old news headlines (3-6 years ago) as a news feed (e.g., data on DUET-102, proxy contest, IND approval, IPO, etc.).
-    *   Current Date in content (indicated in the data): Dec 14, 2026 (Wait, the text says ""At close: Dec 14, 2026"" - likely a data feed quirk or synthetic data, but regardless, the core nature of the page is a stock ticker/quote page).
-
-    *   *Step 1: Entity Verification:* Yes, it is about ""Scopus BioPharma Inc (OTC: SCPS)"", which matches the portfolio company.
-    *   *Step 2: Main Article Validation:* The page is a stock overview page from `kalkine.ca`. While it mentions the company, the primary purpose is providing a stock price quote and financials.
-    *   *Step 3: Strategic Value:*
-        *   Is it a ""stock quote or price page""? **Yes.**
-        *   Is it ""automated market commentary""? **Yes.**
-        *   Does it report a *new* event (fundraising, clinical result, M&A) in the *main* content? No. It lists historical news items from years ago (3, 4, 5, 6 years ago) in a news feed section. The main page is a static stock quote page.
-    *   *Step 4: Be Strict:* The instructions explicitly say: ""Mark FALSE for stock quote or price pages and automated market commentary"".
-
-    *   The article is a stock quote page from kalkine.ca.
-    *   The portfolio company is correctly identified.
-    *   However, the content is an automated financial summary, not a report of a new strategic event.
-    *   The ""News"" section contains stale, historical data (up to 6 years old).
-
-    *   `relevant`: false
-    *   `reason`: ""Verified: The content refers to Scopus BioPharma, but the page is an automated stock quote and financial data summary from kalkine.ca. Per the relevance criteria, stock price pages and automated market commentary are considered irrelevant as they do not report new strategic events such as current fundraising, clinical milestones, or partnerships.""",,,,,,google_news,kalkine.ca,resolved,https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwc043dEFTSE9DZFFfRS1FVnlySlFFRnkwb2QyQ2p6WmdZWmlSYkVXLXg2eHQzQ1B0RDk3bnlBbTNXY29wRXNiRlhQVG8?oc=5,gemma-4-31b-it,,,
-10/12/2026,McDonald's turnaround plan bets on better food and friendlier service - eMarketer,emarketer.com,https://www.emarketer.com/content/mcdonalds-next-turnaround-plan-food-service-ai-drive-thru-remodels,McDonald's turnaround plan bets on better food and friendlier service eMarketer,Google News - Company - Better Meal,better meal,full_keyword,FALSE,"Rejected: The article text is entirely about McDonald's turnaround strategy, food, and service, and does not mention the portfolio company Better Meal in the main body or title. The keyword match appears solely as a result of external search metadata or unrelated site content, meaning there is no verified business development or commercial relevance to Yissum.","FULL_TEXT: {
-  ""relevant"": false,
-  ""reason"": ""Rejected: The article text is entirely about McDonald's turnaround strategy, food, and service, and does not mention the portfolio company Better Meal in the main body or title. The keyword match appears solely as a result of external search metadata or unrelated site content, meaning there is no verified business development or commercial relevance to Yissum.""
-}",,,,,,google_news,eMarketer,resolved,https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmh0VTdUYzJNZ0lMWWxJanNTazBxd253SmEyelNCSVc2dkk0V0dGdklrb3dBeE5peEg5am8wQzdNMnZqeWNNaThqSUo2NjFibXBNdlA2YWJlMklvVjIzZUVDNG5JaUVwemVUUnNhNXhZM1pQdF9xajFISE8yNHZrTWVKTjMtM2JlR0N5M3hjNVVVbXJsXzh3ck1CMmJBU2NOZVE?oc=5,gemini-flash-lite-latest,,,
-10/12/2026,"Warhammer 40,000: Dawn of War IV Maps - Steel Edge - Game Watcher",gamewatcher.com,https://www.gamewatcher.com/warhammer-40k-dawn-of-war-4/maps/steel-edge,"Warhammer 40,000: Dawn of War IV Maps - Steel Edge Game Watcher",Google News - Company - Point 6,Point 6 (Google News query match),full_keyword,FALSE,"Rejected: The article does not discuss the portfolio company Point 6. Instead, the text is entirely about video game maps for Warhammer 40,000, and the company name only appears as a completely unrelated search result artifact, making this a false positive.","SEARCH_SNIPPET_CONTEXT: {
-  ""relevant"": false,
-  ""reason"": ""Rejected: The article does not discuss the portfolio company Point 6. Instead, the text is entirely about video game maps for Warhammer 40,000, and the company name only appears as a completely unrelated search result artifact, making this a false positive.""
-}",,,,,,google_news,Game Watcher,resolved,https://news.google.com/rss/articles/CBMie0FVX3lxTE5GRmZ2ZUU4MmdwQTVta2RkOEZZV3psM1E1eTRSQXhBYjZRaE9tRkxCY25pZXh6QTBRbUd6aXlLMnJsd3ZZXy0wTzdhai1hR0NWVnpKM0dfSERVZHVJY2FYWU5DVkpCdFFQTzdXa0tjeDdsSThEbjlxQ0p3VQ?oc=5,gemini-flash-lite-latest,,,
